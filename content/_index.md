@@ -1,5 +1,5 @@
 ---
-title: Home
+title: zuole's home
 description: "The personal writings and expressions of Grayfox, otherwise known as you too and everyone else. It is a loving and silly place."
 ---
 <img
@@ -7,13 +7,13 @@ description: "The personal writings and expressions of Grayfox, otherwise known 
   src="/images/grayf0x.jpg"
   alt="A foxy face">
 
-## Welcome, friend
+## hello myfriend
 
 ### :purple_heart: :earth_africa: :purple_heart:
 
-Born in [The Abyss](https://en.wikipedia.org/wiki/Edmonton), **Grayfox** - also known as Zerkle Snorp - has spent over two decades fiddling with things on the Internet. Today he does nothing, so stop asking.
+这是我搭建的一个个人博客，欢迎各位的到来。
 
-Their greatest joys are darkness and its quietudes.
+这是一张狼的图片。
 
 <img src="/images/partywizard.gif">
 
